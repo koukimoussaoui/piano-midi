@@ -1,0 +1,35 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers système
+.DS_Store
+
+# Fichiers temporaires
+*.log
+
+# Dataset MAESTRO volumineux
+data/maestro/audio/
+data/maestro/midi/
+data/maestro/maestro-midi.zip
+
+# Fichiers temporaires
+*.tmp
+*.bak
+
+# Environnements et caches
+.env
+.mypy_cache/
+.pytest_cache/
