@@ -20,10 +20,6 @@ __pycache__/
 # Fichiers temporaires
 *.log
 
-# Dataset MAESTRO volumineux
-data/maestro/audio/
-data/maestro/midi/
-data/maestro/maestro-midi.zip
 
 # Fichiers temporaires
 *.tmp
