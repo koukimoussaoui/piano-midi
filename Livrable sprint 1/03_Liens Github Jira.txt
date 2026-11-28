@@ -1,0 +1,3 @@
+Lien GitHub : https://github.com/koukimoussaoui/piano-midi.git
+
+Lien Jira : https://transcription-automatique-de-piano.atlassian.net/jira/software/projects/MIDI/boards/1?filter=&groupBy=none
